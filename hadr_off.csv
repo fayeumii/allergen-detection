@@ -1,0 +1,28 @@
+Model,Dataset,Allergen,Hidden_Total,TP_hidden,FN_hidden,HADR%
+Rule-Based,OFf,Gluten,32,30,2,93.75
+Rule-Based,OFf,Susu,25,24,1,96.0
+Rule-Based,OFf,Telur,0,0,0,
+Rule-Based,OFf,Kacang tanah,0,0,0,
+Rule-Based,OFf,Tree nuts,13,9,4,69.23
+Rule-Based,OFf,Kedelai,5,5,0,100.0
+Rule-Based,OFf,Ikan,1,1,0,100.0
+Rule-Based,OFf,Krustasea,1,1,0,100.0
+Rule-Based,OFf,AGGREGATE,77,70,7,90.91
+LR + TF-IDF,OFf,Gluten,32,8,24,25.0
+LR + TF-IDF,OFf,Susu,25,11,14,44.0
+LR + TF-IDF,OFf,Telur,0,0,0,
+LR + TF-IDF,OFf,Kacang tanah,0,0,0,
+LR + TF-IDF,OFf,Tree nuts,13,6,7,46.15
+LR + TF-IDF,OFf,Kedelai,5,0,5,0.0
+LR + TF-IDF,OFf,Ikan,1,0,1,0.0
+LR + TF-IDF,OFf,Krustasea,1,0,1,0.0
+LR + TF-IDF,OFf,AGGREGATE,77,25,52,32.47
+Linear SVM,OFf,Gluten,32,6,26,18.75
+Linear SVM,OFf,Susu,25,10,15,40.0
+Linear SVM,OFf,Telur,0,0,0,
+Linear SVM,OFf,Kacang tanah,0,0,0,
+Linear SVM,OFf,Tree nuts,13,5,8,38.46
+Linear SVM,OFf,Kedelai,5,0,5,0.0
+Linear SVM,OFf,Ikan,1,0,1,0.0
+Linear SVM,OFf,Krustasea,1,0,1,0.0
+Linear SVM,OFf,AGGREGATE,77,21,56,27.27

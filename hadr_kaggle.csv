@@ -1,0 +1,28 @@
+Model,Dataset,Allergen,Hidden_Total,TP_hidden,FN_hidden,HADR%
+Rule-Based,Kaggle,Gluten,28,0,28,0.0
+Rule-Based,Kaggle,Susu,32,0,32,0.0
+Rule-Based,Kaggle,Telur,32,0,32,0.0
+Rule-Based,Kaggle,Kacang tanah,23,0,23,0.0
+Rule-Based,Kaggle,Tree nuts,28,0,28,0.0
+Rule-Based,Kaggle,Kedelai,25,0,25,0.0
+Rule-Based,Kaggle,Ikan,16,0,16,0.0
+Rule-Based,Kaggle,Krustasea,30,0,30,0.0
+Rule-Based,Kaggle,AGGREGATE,214,0,214,0.0
+LR + TF-IDF,Kaggle,Gluten,28,0,28,0.0
+LR + TF-IDF,Kaggle,Susu,32,0,32,0.0
+LR + TF-IDF,Kaggle,Telur,32,0,32,0.0
+LR + TF-IDF,Kaggle,Kacang tanah,23,0,23,0.0
+LR + TF-IDF,Kaggle,Tree nuts,28,0,28,0.0
+LR + TF-IDF,Kaggle,Kedelai,25,0,25,0.0
+LR + TF-IDF,Kaggle,Ikan,16,0,16,0.0
+LR + TF-IDF,Kaggle,Krustasea,30,0,30,0.0
+LR + TF-IDF,Kaggle,AGGREGATE,214,0,214,0.0
+Linear SVM,Kaggle,Gluten,28,0,28,0.0
+Linear SVM,Kaggle,Susu,32,0,32,0.0
+Linear SVM,Kaggle,Telur,32,0,32,0.0
+Linear SVM,Kaggle,Kacang tanah,23,0,23,0.0
+Linear SVM,Kaggle,Tree nuts,28,0,28,0.0
+Linear SVM,Kaggle,Kedelai,25,0,25,0.0
+Linear SVM,Kaggle,Ikan,16,0,16,0.0
+Linear SVM,Kaggle,Krustasea,30,0,30,0.0
+Linear SVM,Kaggle,AGGREGATE,214,0,214,0.0
